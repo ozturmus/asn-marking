@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/asn-marking/static/css/main.e6c13ad2.css",
+    "main.js": "/asn-marking/static/js/main.9e087d74.js",
+    "static/js/453.78581b25.chunk.js": "/asn-marking/static/js/453.78581b25.chunk.js",
+    "index.html": "/asn-marking/index.html",
+    "main.e6c13ad2.css.map": "/asn-marking/static/css/main.e6c13ad2.css.map",
+    "main.9e087d74.js.map": "/asn-marking/static/js/main.9e087d74.js.map",
+    "453.78581b25.chunk.js.map": "/asn-marking/static/js/453.78581b25.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.9e087d74.js"
+  ]
+}
